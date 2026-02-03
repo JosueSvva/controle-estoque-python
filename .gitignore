@@ -1,0 +1,11 @@
+# Ambiente virtual
+.venv/
+
+# Configurações do PyCharm
+.idea/
+
+# Cache do Python
+__pycache__/
+
+# Arquivos compilados do Python
+*.pyc
